@@ -1,0 +1,38 @@
+.product-footer {
+  position: absolute;
+  height: 28px;
+  left: 245px;
+  overflow: visible;
+  color: #161c2d;
+  top: 5325px;
+  width: 1112px;
+  z-index: 1;
+
+  &__subtitle {
+    position: absolute;
+    font-family: "rubik", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    left: 0;
+    right: 86.15%;
+    font-size: 24px;
+    top: calc(50% - 14px);
+    letter-spacing: -0.1333px;
+    white-space: nowrap;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 26px;
+    left: 66.82%;
+    right: 0;
+    font-size: 15px;
+    text-align: right;
+    top: calc(50% - 12px);
+    letter-spacing: -0.1px;
+    white-space: pre;
+    word-spacing: -0.4px;
+  }
+}

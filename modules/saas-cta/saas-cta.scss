@@ -1,0 +1,139 @@
+.saas-cta {
+  position: absolute;
+  left: 0;
+  top: 5339px;
+  width: 1600px;
+  height: 128px;
+  z-index: 2;
+
+  &__title {
+    position: absolute;
+    height: 128px;
+    left: 245px;
+    overflow: clip;
+    color: #161c2d;
+    top: 0px;
+    width: 503px;
+  }
+
+  &__subtext {
+    position: absolute;
+    bottom: 0;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 32px;
+    left: 0;
+    opacity: 0.7;
+    right: 0;
+    font-size: 19px;
+    top: 50%;
+    letter-spacing: -0.2px;
+  }
+
+  &__title-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 44px;
+    left: 0;
+    right: 3.18%;
+    font-size: 32px;
+    top: calc(50% - 64px);
+    letter-spacing: -1.2px;
+  }
+
+  &__button-solid-style-01 {
+    position: absolute;
+    height: 59px;
+    left: 1182px;
+    top: 35px;
+    width: 173px;
+  }
+
+  &__button-1 {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__rectangle {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 21px;
+    font-size: 17px;
+    color: white;
+    top: calc(50% - 16.5px);
+    letter-spacing: -0.6px;
+    white-space: nowrap;
+  }
+
+  &__button-solid-style-03 {
+    position: absolute;
+    height: 59px;
+    left: 980px;
+    top: 35px;
+    width: 182px;
+  }
+
+  &__button-1-2 {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__rectangle-2 {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 0;
+    opacity: 0.08;
+    border-radius: 8px;
+  }
+
+  &__button-name {
+    translate: 0 -50%;
+    position: absolute;
+    height: 32px;
+    left: 10.82%;
+    overflow: clip;
+    right: 37.63%;
+    top: calc(50% - 0.5px);
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    color: #473bf0;
+    font-size: 17px;
+    top: calc(50% - 16px);
+    letter-spacing: -0.6px;
+    white-space: nowrap;
+  }
+
+  &__tail-right {
+    position: absolute;
+    left: 139px;
+    top: 22px;
+    width: 15px;
+    height: 15px;
+  }
+
+  &__tail-right-2 {
+    position: absolute;
+    left: 147px;
+    top: 21px;
+    width: 16px;
+    height: 16px;
+  }
+}

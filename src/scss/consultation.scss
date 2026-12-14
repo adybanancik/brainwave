@@ -1,0 +1,17 @@
+@use "blocks/fonts";
+@use "blocks/base";
+@use "@/modules/consultation-hero/consultation-hero";
+@use "@/modules/consultation-facts/consultation-facts";
+@use "@/modules/consultation-services/consultation-services";
+@use "@/modules/consultation-content/consultation-content";
+@use "@/modules/consultation-alert/consultation-alert";
+@use "@/modules/consultation-testimonial/consultation-testimonial";
+@use "@/modules/consultation-cta-form/consultation-cta-form";
+@use "@/modules/consultation-cta/consultation-cta";
+@use "@/modules/consultation-footer/consultation-footer";
+@use "@/modules/consultation-heart-2/consultation-heart-2";
+
+.page {
+  height: 4541px;
+  background-color: white;
+}

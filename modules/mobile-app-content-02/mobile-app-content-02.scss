@@ -1,0 +1,287 @@
+.mobile-app-content-02 {
+  position: absolute;
+  left: 0;
+  top: 1663px;
+  width: 1600px;
+  height: 530px;
+  z-index: 8;
+
+  &__content-left {
+    position: absolute;
+    height: 477px;
+    left: 245px;
+    overflow: clip;
+    color: #161c2d;
+    top: 9px;
+    width: 469px;
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 51.36% 27.72% 27.46% 0;
+    overflow: clip;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 42.57% 0 0 0;
+    line-height: 29px;
+    opacity: 0.7;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+
+  &__subtitle {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    right: 34.51%;
+    font-size: 21px;
+    top: calc(50% - 50.5px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__1-copy-7 {
+    position: absolute;
+    inset: 78.83% 27.72% 0 0;
+    overflow: clip;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 42.57% 0 0 0;
+    line-height: 29px;
+    opacity: 0.7;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+
+  &__subtitle-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    right: 16.52%;
+    font-size: 21px;
+    top: calc(50% - 50.5px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__title {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 58px;
+    left: 0;
+    right: 0;
+    font-size: 48px;
+    top: calc(50% - 238.5px);
+    letter-spacing: -1.8px;
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 27.46% 18.12% 59.12% 0;
+    line-height: 32px;
+    opacity: 0.7;
+    font-size: 19px;
+    letter-spacing: -0.2px;
+  }
+
+  &__image {
+    display: contents;
+  }
+
+  &__rectangle {
+    position: absolute;
+    background-color: #473bf0;
+    height: 216px;
+    left: 1180px;
+    opacity: 0.08;
+    border-radius: 10px;
+    top: 0px;
+    width: 175px;
+  }
+
+  &__inner-2 {
+    display: contents;
+  }
+
+  &__bg {
+    position: absolute;
+    background-color: #d8d8d8;
+    height: 502px;
+    left: 1064px;
+    border-radius: 15px;
+    box-shadow: 0px 42px 54px 0px #161c2d1f;
+    top: 28px;
+    width: 258px;
+  }
+
+  &__app-02 {
+    position: absolute;
+    height: 558px;
+    left: 1064px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: -54px -12px;
+    mask-size: 366px 610px;
+    top: 28px;
+    width: 258px;
+    mask-image: url("/images/mobile-app-content-02/icon-1.svg");
+  }
+
+  &__inner-3 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-2 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__inner-4 {
+    position: absolute;
+    left: 990px;
+    overflow: clip;
+    width: 190px;
+    height: 190px;
+    top: 242px;
+  }
+
+  &__rectangle-2 {
+    position: absolute;
+    background-color: #f64b4b;
+    inset: 0;
+    border-radius: 10px;
+    box-shadow: 0px 32px 64px 0px #161c2d42;
+  }
+
+  &__subtext-4 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    left: 24.74%;
+    right: 24.74%;
+    font-size: 19px;
+    text-align: center;
+    color: white;
+    top: calc(50% + 14px);
+    letter-spacing: -0.2px;
+  }
+
+  &__subtext-5 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 500;
+    line-height: normal;
+    left: 24.74%;
+    opacity: 0.71;
+    right: 24.74%;
+    font-size: 13px;
+    text-align: center;
+    color: white;
+    top: calc(50% + 45px);
+    letter-spacing: -0.1368px;
+  }
+
+  &__inner-5 {
+    display: contents;
+  }
+
+  &__oval-copy-3 {
+    position: absolute;
+    inset: 18.42% 21.05% 57.37% 54.74%;
+  }
+
+  &__inner-6 {
+    position: absolute;
+    inset: -3.26%;
+  }
+
+  &__image-3 {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__oval-copy-4 {
+    position: absolute;
+    inset: 18.42% 54.21% 57.37% 21.58%;
+  }
+
+  &__inner-7 {
+    position: absolute;
+    inset: -3.26%;
+  }
+
+  &__image-4 {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__oval {
+    position: absolute;
+    inset: 18.42% 36.32% 57.37% 39.47%;
+  }
+
+  &__inner-8 {
+    position: absolute;
+    inset: -3.26%;
+  }
+
+  &__image-5 {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__app-single-02 {
+    position: absolute;
+    height: 80px;
+    left: 914px;
+    box-shadow: 0px 22px 41px 0px #161c2d1c;
+    top: 124px;
+    width: 197px;
+  }
+
+  &__inner-9 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-6 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__dots {
+    position: absolute;
+    left: 945px;
+    top: 392px;
+    width: 172px;
+    height: 81px;
+  }
+}

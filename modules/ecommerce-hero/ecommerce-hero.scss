@@ -1,0 +1,87 @@
+.ecommerce-hero {
+  overflow: hidden;
+  position: absolute;
+  left: 0;
+  top: 82px;
+  width: 1600px;
+  height: 918px;
+  z-index: 6;
+
+  &__bg {
+    display: contents;
+  }
+
+  &__bg-2 {
+    position: absolute;
+    background-color: #0a0d17;
+    height: 918px;
+    left: 15px;
+    border-radius: 10px;
+    top: 0px;
+    width: 1570px;
+  }
+
+  &__behzad-ghaffarian-nhwgznv85lq-unsplash {
+    position: absolute;
+    height: 1728px;
+    left: -147px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: 162px 374px;
+    mask-size: 1570px 918px;
+    opacity: 0.6;
+    top: -374px;
+    width: 1876px;
+    mask-image: url("/images/ecommerce-hero/icon-1.svg");
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__content {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    height: 250px;
+    left: 508px;
+    overflow: clip;
+    text-align: center;
+    top: 251px;
+    width: 585px;
+  }
+
+  &__title {
+    position: absolute;
+    line-height: 65px;
+    left: 0;
+    right: 0;
+    font-size: 60px;
+    color: white;
+    top: calc(50% - 70px);
+    letter-spacing: -2px;
+  }
+
+  &__subtext {
+    position: absolute;
+    line-height: normal;
+    left: 33.25%;
+    right: 33.08%;
+    color: #f4f7fa;
+    font-size: 13px;
+    top: calc(50% - 125px);
+    letter-spacing: 1.625px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+}

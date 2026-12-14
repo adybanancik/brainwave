@@ -1,0 +1,389 @@
+.agency-features {
+  position: absolute;
+  left: 0;
+  top: 3449px;
+  width: 1600px;
+  height: 1118px;
+  z-index: 4;
+
+  &__bg {
+    position: absolute;
+    background-color: #f4f7fa;
+    height: 1118px;
+    left: 0;
+    top: 0px;
+    width: 1600px;
+  }
+
+  &__cta-02 {
+    display: contents;
+  }
+
+  &__title {
+    position: absolute;
+    height: 128px;
+    left: 245px;
+    overflow: clip;
+    color: #161c2d;
+    top: 902px;
+    width: 589px;
+  }
+
+  &__subtext {
+    position: absolute;
+    bottom: 0;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 32px;
+    left: 0;
+    opacity: 0.7;
+    right: 0;
+    font-size: 19px;
+    top: 50%;
+    letter-spacing: -0.2px;
+  }
+
+  &__title-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 44px;
+    left: 0;
+    right: 10.7%;
+    font-size: 32px;
+    top: calc(50% - 64px);
+    letter-spacing: -1.2px;
+  }
+
+  &__button-solid-style-01 {
+    position: absolute;
+    height: 59px;
+    left: 1135px;
+    top: 937px;
+    width: 220px;
+  }
+
+  &__button-1 {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__rectangle {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    right: 0;
+    font-size: 17px;
+    text-align: center;
+    color: white;
+    top: calc(50% - 16.5px);
+    letter-spacing: -0.6px;
+  }
+
+  &__inner {
+    position: absolute;
+    height: 134px;
+    left: 815px;
+    overflow: clip;
+    top: 351px;
+    width: 409px;
+  }
+
+  &__subtitle {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 26.65%;
+    right: 36.43%;
+    color: #161c2d;
+    font-size: 21px;
+    top: calc(50% - 67px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 35.07% 0 0 26.65%;
+    line-height: 29px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+
+  &__icon {
+    display: contents;
+  }
+
+  &__rectangle-2 {
+    position: absolute;
+    background-color: #f64b4b;
+    inset: 4.48% 80.68% 36.57% 0;
+    opacity: 0.1;
+    border-radius: 15px;
+  }
+
+  &__ic-layers-48px {
+    position: absolute;
+    inset: 20.15% 86.06% 52.24% 5.38%;
+  }
+
+  &__image {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__inner-2 {
+    position: absolute;
+    height: 134px;
+    left: 356px;
+    overflow: clip;
+    top: 351px;
+    width: 409px;
+  }
+
+  &__subtitle-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 26.65%;
+    right: 9.78%;
+    color: #161c2d;
+    font-size: 21px;
+    top: calc(50% - 67px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__subtext-4 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 35.07% 0 0 26.65%;
+    line-height: 29px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+
+  &__icon-2 {
+    display: contents;
+  }
+
+  &__rectangle-3 {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 4.48% 80.68% 36.57% 0;
+    opacity: 0.1;
+    border-radius: 15px;
+  }
+
+  &__business-contact-86 {
+    position: absolute;
+    inset: 20.15% 86.06% 51.49% 5.38%;
+  }
+
+  &__image-2 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__2-copy {
+    position: absolute;
+    height: 134px;
+    left: 815px;
+    overflow: clip;
+    top: 565px;
+    width: 409px;
+  }
+
+  &__subtitle-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 26.65%;
+    right: 27.63%;
+    color: #161c2d;
+    font-size: 21px;
+    top: calc(50% - 67px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__subtext-5 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 35.07% 0 0 26.65%;
+    line-height: 29px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+
+  &__icon-3 {
+    display: contents;
+  }
+
+  &__rectangle-4 {
+    position: absolute;
+    background-color: #161c2d;
+    inset: 4.48% 80.68% 36.57% 0;
+    opacity: 0.1;
+    border-radius: 15px;
+  }
+
+  &__ic-timelapse-48px {
+    position: absolute;
+    inset: 20.9% 85.82% 52.24% 5.38%;
+  }
+
+  &__image-3 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__1-copy {
+    position: absolute;
+    height: 134px;
+    left: 356px;
+    overflow: clip;
+    top: 565px;
+    width: 409px;
+  }
+
+  &__subtitle-4 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 26.65%;
+    right: 22%;
+    color: #161c2d;
+    font-size: 21px;
+    top: calc(50% - 67px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__subtext-6 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 35.07% 0 0 26.65%;
+    line-height: 29px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+
+  &__icon-4 {
+    display: contents;
+  }
+
+  &__rectangle-5 {
+    position: absolute;
+    background-color: #68d585;
+    inset: 4.48% 80.68% 36.57% 0;
+    opacity: 0.1;
+    border-radius: 15px;
+  }
+
+  &__chat-33 {
+    position: absolute;
+    inset: 21.64% 85.82% 52.99% 5.38%;
+  }
+
+  &__image-4 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__title-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    height: 135px;
+    left: 506px;
+    overflow: clip;
+    text-align: center;
+    top: 118px;
+    width: 589px;
+  }
+
+  &__subtext-7 {
+    position: absolute;
+    inset: 0 0 88.15% 0;
+    line-height: normal;
+    color: #f64b4b;
+    font-size: 13px;
+    letter-spacing: 1.625px;
+    text-transform: uppercase;
+  }
+
+  &__title-4 {
+    position: absolute;
+    line-height: 48px;
+    left: 5.77%;
+    right: 5.77%;
+    color: #161c2d;
+    font-size: 36px;
+    top: calc(50% - 28.5px);
+    letter-spacing: -1.2px;
+  }
+
+  &__inner-3 {
+    position: absolute;
+    height: 1px;
+    left: 245px;
+    top: 821.5px;
+    width: 1111px;
+  }
+
+  &__image-5 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__dots {
+    position: absolute;
+    left: -34px;
+    top: 167px;
+    width: 123px;
+    height: 112px;
+  }
+}

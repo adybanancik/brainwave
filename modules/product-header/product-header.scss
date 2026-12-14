@@ -1,0 +1,72 @@
+.product-header {
+  position: absolute;
+  height: 50px;
+  left: 25px;
+  overflow: clip;
+  top: 16px;
+  width: 1561px;
+  z-index: 8;
+
+  &__subtitle {
+    position: absolute;
+    font-family: "rubik", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    left: 0;
+    right: 90.13%;
+    color: #161c2d;
+    font-size: 24px;
+    top: calc(50% - 16px);
+    letter-spacing: -0.1333px;
+    white-space: nowrap;
+  }
+
+  &__menu {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 26px;
+    left: 39.01%;
+    right: 39.65%;
+    color: #161c2d;
+    font-size: 15px;
+    text-align: center;
+    top: calc(50% - 13px);
+    letter-spacing: -0.1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__button-solid-style-06 {
+    position: absolute;
+    inset: 0 0 0 84.18%;
+  }
+
+  &__button-1 {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__bg {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    left: 0;
+    right: 0;
+    font-size: 17px;
+    text-align: center;
+    color: white;
+    top: calc(50% - 12px);
+    letter-spacing: -0.5px;
+  }
+}

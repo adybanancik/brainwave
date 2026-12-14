@@ -1,0 +1,118 @@
+.product-content-03 {
+  position: absolute;
+  left: 0;
+  top: 2601px;
+  width: 1600px;
+  height: 1000px;
+  z-index: 4;
+
+  &__bg {
+    position: absolute;
+    background-color: #161c2d;
+    height: 1000px;
+    left: 0;
+    top: 0px;
+    width: 1606px;
+  }
+
+  &__music-wave-2 {
+    position: absolute;
+    height: 669px;
+    left: -48px;
+    opacity: 0.15;
+    top: 331px;
+    width: 1826px;
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__right {
+    position: absolute;
+    height: 305px;
+    left: 776px;
+    top: 545px;
+    width: 220px;
+  }
+
+  &__inner-2 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-2 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__left {
+    position: absolute;
+    height: 306px;
+    left: 605px;
+    top: 425px;
+    width: 214px;
+  }
+
+  &__inner-3 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-3 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__title {
+    position: absolute;
+    height: 202px;
+    left: 563px;
+    overflow: clip;
+    text-align: center;
+    color: white;
+    top: 148px;
+    width: 475px;
+  }
+
+  &__title-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 58px;
+    left: 0;
+    right: 0;
+    font-size: 48px;
+    top: calc(50% - 101px);
+    letter-spacing: -1.8px;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 68.32% 7.58% 0 7.37%;
+    line-height: 32px;
+    opacity: 0.65;
+    font-size: 19px;
+    letter-spacing: -0.2px;
+  }
+}

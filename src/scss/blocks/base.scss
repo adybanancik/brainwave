@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.page {
+  position: relative;
+  left: 50%;
+  width: 1600px;
+  margin: 0;
+  transform: translateX(-50%);
+  overflow: hidden;
+  contain: paint;
+  font-family: "Gilroy", "dm-sans", sans-serif;
+  color: #161c2d;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  font: inherit;
+}
+
+img {
+  display: block;
+}

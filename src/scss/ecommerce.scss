@@ -1,0 +1,16 @@
+@use "blocks/fonts";
+@use "blocks/base";
+@use "@/modules/ecommerce-header/ecommerce-header";
+@use "@/modules/ecommerce-hero/ecommerce-hero";
+@use "@/modules/ecommerce-category/ecommerce-category";
+@use "@/modules/ecommerce-all-items/ecommerce-all-items";
+@use "@/modules/ecommerce-content/ecommerce-content";
+@use "@/modules/ecommerce-testimonial/ecommerce-testimonial";
+@use "@/modules/ecommerce-cta/ecommerce-cta";
+@use "@/modules/ecommerce-footer/ecommerce-footer";
+@use "@/modules/ecommerce-path/ecommerce-path";
+
+.page {
+  height: 5998px;
+  background-color: #fdfdff;
+}

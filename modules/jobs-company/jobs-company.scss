@@ -1,0 +1,293 @@
+.jobs-company {
+  position: absolute;
+  left: 0;
+  top: 875px;
+  width: 1600px;
+  height: 338px;
+  z-index: 7;
+
+  &__logos {
+    display: contents;
+  }
+
+  &__object {
+    display: contents;
+  }
+
+  &__logo-1 {
+    position: absolute;
+    height: 24px;
+    left: 418px;
+    opacity: 0.5;
+    top: 238px;
+    width: 146px;
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-1-2 {
+    position: absolute;
+    background-color: #161c2d;
+    height: 24px;
+    left: 418px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 146px 24px;
+    opacity: 0.5;
+    top: 238px;
+    width: 146px;
+    mask-image: url("/images/jobs-company/photo-3.png");
+  }
+
+  &__object-2 {
+    display: contents;
+  }
+
+  &__logo-2 {
+    position: absolute;
+    height: 31px;
+    left: 642px;
+    opacity: 0.5;
+    top: 236px;
+    width: 155px;
+  }
+
+  &__inner-2 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-2 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-2-2 {
+    position: absolute;
+    background-color: #161c2d;
+    height: 31px;
+    left: 642px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 155px 31px;
+    opacity: 0.5;
+    top: 236px;
+    width: 155px;
+    mask-image: url("/images/jobs-company/photo-4.png");
+  }
+
+  &__object-3 {
+    display: contents;
+  }
+
+  &__logo-3 {
+    position: absolute;
+    height: 30px;
+    left: 851px;
+    opacity: 0.5;
+    top: 237px;
+    width: 154px;
+  }
+
+  &__inner-3 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-3 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-3-2 {
+    position: absolute;
+    background-color: #161c2d;
+    height: 30px;
+    left: 851px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 154px 30px;
+    opacity: 0.5;
+    top: 237px;
+    width: 154px;
+    mask-image: url("/images/jobs-company/photo-5.png");
+  }
+
+  &__object-4 {
+    display: contents;
+  }
+
+  &__logo-4 {
+    position: absolute;
+    height: 35px;
+    left: 1087px;
+    opacity: 0.5;
+    top: 234px;
+    width: 97px;
+  }
+
+  &__inner-4 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-4 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-4-2 {
+    position: absolute;
+    background-color: #161c2d;
+    height: 35px;
+    left: 1087px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 97px 35px;
+    opacity: 0.5;
+    top: 234px;
+    width: 97px;
+    mask-image: url("/images/jobs-company/photo-1.png");
+  }
+
+  &__object-5 {
+    display: contents;
+  }
+
+  &__logo-5 {
+    position: absolute;
+    height: 28px;
+    left: 623px;
+    opacity: 0.5;
+    top: 310px;
+    width: 105px;
+  }
+
+  &__inner-5 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-5 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-5-2 {
+    position: absolute;
+    background-color: #161c2d;
+    height: 28px;
+    left: 623px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 105px 28px;
+    opacity: 0.5;
+    top: 310px;
+    width: 105px;
+    mask-image: url("/images/jobs-company/photo-2.png");
+  }
+
+  &__object-6 {
+    display: contents;
+  }
+
+  &__logo-6 {
+    position: absolute;
+    height: 31px;
+    left: 812px;
+    opacity: 0.5;
+    top: 306px;
+    width: 115px;
+  }
+
+  &__inner-6 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-6 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-6-2 {
+    position: absolute;
+    background-color: #161c2d;
+    height: 31px;
+    left: 812px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 115px 31px;
+    opacity: 0.5;
+    top: 306px;
+    width: 115px;
+    mask-image: url("/images/jobs-company/photo-6.png");
+  }
+
+  &__title {
+    position: absolute;
+    height: 174px;
+    left: 458px;
+    overflow: clip;
+    color: #161c2d;
+    text-align: center;
+    top: 0px;
+    width: 686px;
+  }
+
+  &__title-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 48px;
+    left: 23.18%;
+    right: 23.03%;
+    font-size: 36px;
+    top: calc(50% - 87px);
+    letter-spacing: -1.2px;
+    white-space: nowrap;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 44.83% 0 0 0;
+    line-height: 32px;
+    opacity: 0.7;
+    font-size: 19px;
+    letter-spacing: -0.2px;
+  }
+}

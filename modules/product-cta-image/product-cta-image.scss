@@ -1,0 +1,24 @@
+.product-cta-image {
+  position: absolute;
+  left: 0;
+  top: 4489px;
+  width: 1600px;
+  height: 792px;
+  z-index: 2;
+
+  &__bg {
+    position: absolute;
+    height: 792px;
+    left: 0;
+    top: 0px;
+    width: 1600px;
+  }
+
+  &__image {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+  }
+}

@@ -1,0 +1,339 @@
+.mobile-app-hero {
+  position: absolute;
+  left: 0;
+  top: -45px;
+  width: 1600px;
+  height: 954px;
+  z-index: 9;
+
+  &__bg {
+    display: contents;
+  }
+
+  &__bg-2 {
+    position: absolute;
+    height: 953px;
+    left: 0;
+    top: 0px;
+    width: 1600px;
+    background-image: linear-gradient(210.9295372515196deg, rgb(123, 17, 249) 0.29644%, rgb(121, 34, 216) 39.59%, rgb(54, 54, 178) 100%);
+  }
+
+  &__image {
+    display: contents;
+  }
+
+  &__rectangle {
+    position: absolute;
+    background-color: white;
+    height: 451px;
+    left: 913px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: -913px -363px;
+    mask-size: 1600px 953px;
+    opacity: 0.09;
+    border-radius: 15px;
+    top: 363px;
+    width: 308px;
+    mask-image: url("/images/mobile-app-hero/icon-5.svg");
+  }
+
+  &__group {
+    display: contents;
+  }
+
+  &__bg-3 {
+    position: absolute;
+    background-color: #d8d8d8;
+    border-width: 10px;
+    border-style: solid;
+    border-color: white;
+    height: 729px;
+    left: 955px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: -955px -224px;
+    mask-size: 1600px 953px;
+    border-radius: 15px;
+    top: 224px;
+    width: 341px;
+    mask-image: url("/images/mobile-app-hero/icon-5.svg");
+  }
+
+  &__app-single-01 {
+    position: absolute;
+    height: 735.464px;
+    left: 955px;
+    mask-position: -955px -224px, -5px -5px;
+    mask-size: 1600px 953px, 351px 739px;
+    top: 224px;
+    width: 341px;
+    mask-image: url("/images/mobile-app-hero/icon-5.svg"), url("/images/mobile-app-hero/icon-4.svg");
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-2 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__app-single-01-2 {
+    position: absolute;
+    height: 126px;
+    left: 810px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: -810px -603px;
+    mask-size: 1600px 953px;
+    box-shadow: 0px 2px 124px 0px #0000002b;
+    top: 603px;
+    width: 428px;
+    mask-image: url("/images/mobile-app-hero/icon-5.svg");
+  }
+
+  &__inner-2 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-3 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__oval {
+    position: absolute;
+    left: -880px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: 880px 733px;
+    mask-size: 1600px 953px;
+    width: 1151px;
+    height: 1151px;
+    top: -733px;
+    mask-image: url("/images/mobile-app-hero/icon-5.svg");
+  }
+
+  &__image-4 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__oval-copy {
+    position: absolute;
+    height: 1644px;
+    left: -1137px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: 1137px 999.5px;
+    mask-size: 1600px 953px;
+    top: -999.5px;
+    width: 1645px;
+    mask-image: url("/images/mobile-app-hero/icon-5.svg");
+  }
+
+  &__image-5 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__oval-copy-2 {
+    position: absolute;
+    height: 2242px;
+    left: -1467px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: 1467px 1318px;
+    mask-size: 1600px 953px;
+    top: -1318px;
+    width: 2243px;
+    mask-image: url("/images/mobile-app-hero/icon-5.svg");
+  }
+
+  &__image-6 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__wave {
+    position: absolute;
+    height: 223.758px;
+    left: 0;
+    top: 730px;
+    width: 1612.801px;
+  }
+
+  &__image-7 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__content {
+    display: contents;
+  }
+
+  &__top {
+    position: absolute;
+    height: 345px;
+    left: 244px;
+    overflow: clip;
+    top: 228px;
+    width: 541px;
+  }
+
+  &__button-solid-style-04 {
+    position: absolute;
+    inset: 82.9% 63.96% 0 0;
+  }
+
+  &__button-1 {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__rectangle-2 {
+    position: absolute;
+    background-color: #f74d4d;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    right: 0;
+    font-size: 17px;
+    text-align: center;
+    color: white;
+    top: calc(50% - 16.5px);
+    letter-spacing: -0.6px;
+  }
+
+  &__title {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 65px;
+    left: 0;
+    right: 0;
+    font-size: 60px;
+    color: white;
+    top: calc(50% - 172.5px);
+    letter-spacing: -2px;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 44.93% 7.58% 27.25% 0;
+    line-height: 32px;
+    opacity: 0.65;
+    font-size: 19px;
+    color: white;
+    letter-spacing: -0.2px;
+  }
+
+  &__download {
+    position: absolute;
+    height: 99px;
+    left: 245px;
+    overflow: clip;
+    top: 634px;
+    width: 383px;
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    left: 0;
+    right: 59.01%;
+    color: #f4f7fa;
+    font-size: 13px;
+    top: calc(50% - 49.5px);
+    letter-spacing: 1.625px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  &__buttons {
+    display: contents;
+  }
+
+  &__app-store {
+    position: absolute;
+    inset: 41.41% 51.96% 0 0;
+  }
+
+  &__inner-3 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-8 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__play-store {
+    position: absolute;
+    inset: 41.41% 0 0 51.96%;
+  }
+
+  &__inner-4 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-9 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__dots {
+    position: absolute;
+    left: 1222px;
+    top: 181px;
+    width: 123px;
+    height: 112px;
+  }
+}

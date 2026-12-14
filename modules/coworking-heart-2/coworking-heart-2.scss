@@ -1,0 +1,13 @@
+.coworking-heart-2 {
+  position: absolute;
+  inset: 99.09% 57% 0.68% 42.13%;
+  z-index: 9;
+
+  &__image {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+}

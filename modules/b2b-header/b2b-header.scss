@@ -1,0 +1,72 @@
+.b2b-header {
+  position: absolute;
+  height: 45px;
+  left: 48px;
+  overflow: clip;
+  top: 18px;
+  width: 1507px;
+  z-index: 10;
+
+  &__subtitle {
+    position: absolute;
+    font-family: "rubik", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    left: 0;
+    right: 88.12%;
+    color: #161c2d;
+    font-size: 28px;
+    top: calc(50% - 19.5px);
+    letter-spacing: -0.1556px;
+    white-space: nowrap;
+  }
+
+  &__menu {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 26px;
+    left: 63.9%;
+    right: 14%;
+    color: #161c2d;
+    font-size: 15px;
+    text-align: right;
+    top: calc(50% - 12.5px);
+    letter-spacing: -0.1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__button-solid-style-06 {
+    position: absolute;
+    inset: 0 0 0 88.85%;
+  }
+
+  &__button-1 {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__bg {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    left: 0;
+    right: 0;
+    font-size: 17px;
+    text-align: center;
+    color: white;
+    top: calc(50% - 11.5px);
+    letter-spacing: -0.5px;
+  }
+}

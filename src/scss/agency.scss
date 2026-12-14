@@ -1,0 +1,17 @@
+@use "blocks/fonts";
+@use "blocks/base";
+@use "@/modules/agency-header/agency-header";
+@use "@/modules/agency-hero/agency-hero";
+@use "@/modules/agency-services/agency-services";
+@use "@/modules/agency-testimonial-second/agency-testimonial-second";
+@use "@/modules/agency-about/agency-about";
+@use "@/modules/agency-facts/agency-facts";
+@use "@/modules/agency-features/agency-features";
+@use "@/modules/agency-works/agency-works";
+@use "@/modules/agency-testimonial/agency-testimonial";
+@use "@/modules/agency-footer/agency-footer";
+
+.page {
+  height: 7713px;
+  background-color: white;
+}

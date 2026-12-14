@@ -1,0 +1,16 @@
+@use "blocks/fonts";
+@use "blocks/base";
+@use "@/modules/jobs-header/jobs-header";
+@use "@/modules/jobs-hero/jobs-hero";
+@use "@/modules/jobs-company/jobs-company";
+@use "@/modules/jobs-category/jobs-category";
+@use "@/modules/jobs-content/jobs-content";
+@use "@/modules/jobs-jobs/jobs-jobs";
+@use "@/modules/jobs-news/jobs-news";
+@use "@/modules/jobs-subscribe/jobs-subscribe";
+@use "@/modules/jobs-footer/jobs-footer";
+
+.page {
+  height: 5951px;
+  background-color: white;
+}

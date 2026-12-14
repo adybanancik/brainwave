@@ -1,0 +1,18 @@
+@use "blocks/fonts";
+@use "blocks/base";
+@use "@/modules/saas-header/saas-header";
+@use "@/modules/saas-hero/saas-hero";
+@use "@/modules/saas-features/saas-features";
+@use "@/modules/saas-content-01/saas-content-01";
+@use "@/modules/saas-facts/saas-facts";
+@use "@/modules/saas-content-02/saas-content-02";
+@use "@/modules/saas-testimonial/saas-testimonial";
+@use "@/modules/saas-pricing/saas-pricing";
+@use "@/modules/saas-faq/saas-faq";
+@use "@/modules/saas-cta/saas-cta";
+@use "@/modules/saas-footer/saas-footer";
+
+.page {
+  height: 6035px;
+  background-color: #fcfdfe;
+}

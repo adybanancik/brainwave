@@ -1,0 +1,455 @@
+.coworking-hero {
+  overflow: hidden;
+  position: absolute;
+  left: 0;
+  top: 0px;
+  width: 1600px;
+  height: 1001px;
+  z-index: 8;
+
+  &__bg {
+    display: contents;
+  }
+
+  &__bg-2 {
+    position: absolute;
+    background-color: #161c2d;
+    height: 1001px;
+    left: 0;
+    top: 0px;
+    width: 1600px;
+  }
+
+  &__austin-distel-wawefydpkag-unsplash {
+    position: absolute;
+    height: 2434px;
+    left: -475px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: 475px 1160px;
+    mask-size: 1600px 1001px;
+    opacity: 0.2;
+    top: -1160px;
+    width: 3246px;
+    mask-image: url("/images/coworking-hero/icon-3.svg");
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__content {
+    position: absolute;
+    height: 387px;
+    left: 411px;
+    overflow: clip;
+    top: 291px;
+    width: 770px;
+  }
+
+  &__video {
+    position: absolute;
+    inset: 92.51% 32.6% 0 33.77%;
+    overflow: clip;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 29px;
+    left: 11.2%;
+    right: 1.16%;
+    font-size: 17px;
+    color: white;
+    top: calc(50% - 14.5px);
+    letter-spacing: -0.2px;
+    white-space: nowrap;
+  }
+
+  &__icon {
+    position: absolute;
+    inset: 20.69% 93.05% 17.24% 0;
+  }
+
+  &__inner-2 {
+    position: absolute;
+    inset: -2.78%;
+  }
+
+  &__image-2 {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__form {
+    display: contents;
+  }
+
+  &__bg-3 {
+    position: absolute;
+    background-color: white;
+    inset: 57.88% 0 17.57% 0;
+    border-radius: 10px;
+    box-shadow: 0px 54px 53px -23px #161c2d80;
+  }
+
+  &__button-solid-style-04 {
+    position: absolute;
+    inset: 63.82% 2.6% 23% 71.56%;
+  }
+
+  &__button-1 {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__rectangle {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    right: 0;
+    font-size: 17px;
+    text-align: center;
+    color: white;
+    top: calc(50% - 16.5px);
+    letter-spacing: -0.6px;
+  }
+
+  &__input-select-with-label {
+    position: absolute;
+    inset: 64.08% 66.1% 23% 1.43%;
+  }
+
+  &__input {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__bg-main {
+    position: absolute;
+    background-color: white;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__bg-border {
+    position: absolute;
+    border-width: 1px;
+    border-color: #e7e9ed;
+    border-style: solid;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 26px;
+    left: 46px;
+    color: #161c2d;
+    font-size: 15px;
+    top: calc(50% - 13px);
+    letter-spacing: -0.1px;
+    width: 162px;
+  }
+
+  &__icons-dropdown-solid {
+    position: absolute;
+    inset: 32% 4.8% 32% 88%;
+  }
+
+  &__drop-icon {
+    display: contents;
+  }
+
+  &__path {
+    translate: 0 -50%;
+    position: absolute;
+    height: 5px;
+    right: 4px;
+    top: calc(50% + 0.5px);
+    width: 10px;
+  }
+
+  &__image-3 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__icons-regular-solid-map {
+    position: absolute;
+    inset: 20% 84.4% 20% 3.6%;
+  }
+
+  &__pin-3-2 {
+    translate: -50% -50%;
+    position: absolute;
+    height: 17.063px;
+    left: calc(50% + 0.5px);
+    top: calc(50% - 0.47px);
+    width: 13px;
+  }
+
+  &__image-4 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__input-select-with-label-copy {
+    position: absolute;
+    inset: 64.08% 30.39% 23% 37.14%;
+  }
+
+  &__input-2 {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__bg-main-2 {
+    position: absolute;
+    background-color: white;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__bg-border-2 {
+    position: absolute;
+    border-width: 1px;
+    border-color: #e7e9ed;
+    border-style: solid;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-4 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 26px;
+    left: 46px;
+    color: #161c2d;
+    font-size: 15px;
+    top: calc(50% - 13px);
+    letter-spacing: -0.1px;
+    width: 162px;
+  }
+
+  &__icons-dropdown-solid-2 {
+    position: absolute;
+    inset: 32% 4.8% 32% 88%;
+  }
+
+  &__drop-icon-2 {
+    display: contents;
+  }
+
+  &__path-2 {
+    translate: 0 -50%;
+    position: absolute;
+    height: 5px;
+    right: 4px;
+    top: calc(50% + 0.5px);
+    width: 10px;
+  }
+
+  &__image-5 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__icons-regular-solid-calendar {
+    position: absolute;
+    inset: 20% 84.4% 20% 3.6%;
+  }
+
+  &__calendar-60 {
+    position: absolute;
+    inset: 23.33%;
+  }
+
+  &__inner-3 {
+    position: absolute;
+    inset: -6.25%;
+  }
+
+  &__image-6 {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__inner-4 {
+    position: absolute;
+    inset: 58.14% 64.55% 17.57% 35.32%;
+  }
+
+  &__inner-5 {
+    position: absolute;
+    inset: 0.53% 0;
+  }
+
+  &__image-7 {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__title {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 0;
+    left: 2.21%;
+    right: 1.04%;
+    font-size: 60px;
+    text-align: center;
+    color: white;
+    top: calc(50% - 143.5px);
+    letter-spacing: -2px;
+  }
+
+  &__subtext-5 {
+    line-height: 65px;
+    display: block;
+  }
+
+  &__subtext-6 {
+    line-height: 65px;
+    display: block;
+  }
+
+  &__subtext-7 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    left: 36.1%;
+    right: 34.68%;
+    color: #68d585;
+    font-size: 13px;
+    text-align: center;
+    top: calc(50% - 193.5px);
+    letter-spacing: 1.625px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  &__down {
+    display: contents;
+  }
+
+  &__oval {
+    position: absolute;
+    left: 780px;
+    width: 40px;
+    height: 40px;
+    top: 900px;
+  }
+
+  &__inner-7 {
+    position: absolute;
+    inset: -2.5%;
+  }
+
+  &__image-8 {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__small-down {
+    display: contents;
+  }
+
+  &__path-3 {
+    position: absolute;
+    height: 6px;
+    left: 794px;
+    top: 917px;
+    width: 12px;
+  }
+
+  &__inner-8 {
+    position: absolute;
+    inset: -16.67% -8.33%;
+  }
+
+  &__image-9 {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__header {
+    position: absolute;
+    height: 29px;
+    left: 245px;
+    overflow: clip;
+    color: white;
+    top: 25px;
+    width: 1110px;
+  }
+
+  &__subtitle {
+    position: absolute;
+    font-family: "rubik", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    left: 0;
+    right: 86.13%;
+    font-size: 24px;
+    top: calc(50% - 14.5px);
+    letter-spacing: -0.1333px;
+    white-space: nowrap;
+  }
+
+  &__menu {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 26px;
+    left: 70%;
+    right: 0;
+    font-size: 15px;
+    text-align: right;
+    top: calc(50% - 11.5px);
+    letter-spacing: -0.1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

@@ -1,0 +1,15 @@
+@use "blocks/fonts";
+@use "blocks/base";
+@use "@/modules/product-header/product-header";
+@use "@/modules/product-hero/product-hero";
+@use "@/modules/product-content-01/product-content-01";
+@use "@/modules/product-content-02/product-content-02";
+@use "@/modules/product-content-03/product-content-03";
+@use "@/modules/product-pricing/product-pricing";
+@use "@/modules/product-cta-image/product-cta-image";
+@use "@/modules/product-footer/product-footer";
+
+.page {
+  height: 5396px;
+  background-color: #fdfdff;
+}

@@ -1,0 +1,80 @@
+.b2b-cta {
+  position: absolute;
+  left: 0;
+  top: 4077px;
+  width: 1600px;
+  height: 169px;
+  z-index: 2;
+
+  &__rectangle {
+    position: absolute;
+    background-color: #68d585;
+    height: 169px;
+    left: 0;
+    top: 0px;
+    width: 1600px;
+  }
+
+  &__group {
+    display: contents;
+  }
+
+  &__title {
+    position: absolute;
+    height: 44px;
+    left: 529px;
+    overflow: visible;
+    top: 63px;
+    width: 308px;
+  }
+
+  &__title-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 44px;
+    left: 2.27%;
+    right: 0;
+    font-size: 32px;
+    text-align: right;
+    color: white;
+    top: calc(50% - 22px);
+    letter-spacing: -1.2px;
+    white-space: nowrap;
+  }
+
+  &__button-solid-style-01 {
+    position: absolute;
+    height: 50px;
+    left: 872px;
+    top: 60px;
+    width: 202px;
+  }
+
+  &__button-1-copy {
+    position: absolute;
+    inset: 0;
+    overflow: visible;
+  }
+
+  &__rectangle-2 {
+    position: absolute;
+    background-color: white;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    right: 0;
+    color: #161c2d;
+    font-size: 17px;
+    text-align: center;
+    top: calc(50% - 16px);
+    letter-spacing: -0.6px;
+  }
+}

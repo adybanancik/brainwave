@@ -1,0 +1,116 @@
+.consultation-cta {
+  position: absolute;
+  left: 0;
+  top: 3807px;
+  width: 1600px;
+  height: 88px;
+  z-index: 2;
+
+  &__title {
+    position: absolute;
+    height: 88px;
+    left: 245px;
+    overflow: clip;
+    top: 0px;
+    width: 508px;
+  }
+
+  &__title-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 44px;
+    left: 0;
+    right: 0;
+    color: #161c2d;
+    font-size: 32px;
+    top: calc(50% - 44px);
+    letter-spacing: -1.2px;
+  }
+
+  &__button-solid-style-01 {
+    position: absolute;
+    height: 59px;
+    left: 1185px;
+    top: 14px;
+    width: 170px;
+  }
+
+  &__button-1 {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__rectangle {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 21px;
+    font-size: 17px;
+    color: white;
+    top: calc(50% - 16.5px);
+    letter-spacing: -0.6px;
+    white-space: nowrap;
+  }
+
+  &__input-regular-01 {
+    position: absolute;
+    height: 59px;
+    left: 875px;
+    top: 14px;
+    width: 290px;
+  }
+
+  &__input {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__bg-solid {
+    position: absolute;
+    background-color: white;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__bg-border {
+    position: absolute;
+    border-width: 1px;
+    border-color: #e7e9ed;
+    border-style: solid;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: normal;
+    left: 19px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 15px;
+    top: calc(50% - 9.5px);
+    letter-spacing: -0.1765px;
+    white-space: nowrap;
+  }
+
+  &__tail-right {
+    position: absolute;
+    left: 136px;
+    top: 22px;
+    width: 15px;
+    height: 15px;
+  }
+}

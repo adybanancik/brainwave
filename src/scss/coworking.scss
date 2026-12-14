@@ -1,0 +1,16 @@
+@use "blocks/fonts";
+@use "blocks/base";
+@use "@/modules/coworking-hero/coworking-hero";
+@use "@/modules/coworking-facts/coworking-facts";
+@use "@/modules/coworking-locations/coworking-locations";
+@use "@/modules/coworking-content-01/coworking-content-01";
+@use "@/modules/coworking-features/coworking-features";
+@use "@/modules/coworking-content-02/coworking-content-02";
+@use "@/modules/coworking-subscribe/coworking-subscribe";
+@use "@/modules/coworking-footer/coworking-footer";
+@use "@/modules/coworking-heart-2/coworking-heart-2";
+
+.page {
+  height: 5719px;
+  background-color: #fdfdff;
+}

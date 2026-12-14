@@ -1,0 +1,270 @@
+.web-app-logos {
+  position: absolute;
+  left: 0;
+  top: 834px;
+  width: 1600px;
+  height: 95px;
+  z-index: 7;
+
+  &__object {
+    display: contents;
+  }
+
+  &__logo-1 {
+    position: absolute;
+    height: 24px;
+    left: 245px;
+    opacity: 0.8;
+    top: 3px;
+    width: 140px;
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-1-2 {
+    position: absolute;
+    background-color: #7d818d;
+    height: 24px;
+    left: 245px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 140px 24px;
+    opacity: 0.8;
+    top: 3px;
+    width: 140px;
+    mask-image: url("/images/web-app-logos/photo-5.png");
+  }
+
+  &__object-2 {
+    display: contents;
+  }
+
+  &__logo-2 {
+    position: absolute;
+    height: 30px;
+    left: 459px;
+    opacity: 0.8;
+    top: 2px;
+    width: 148px;
+  }
+
+  &__inner-2 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-2 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-2-2 {
+    position: absolute;
+    background-color: #7d818d;
+    height: 30px;
+    left: 459px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 148px 30px;
+    opacity: 0.8;
+    top: 2px;
+    width: 148px;
+    mask-image: url("/images/web-app-logos/photo-6.png");
+  }
+
+  &__object-3 {
+    display: contents;
+  }
+
+  &__logo-3 {
+    position: absolute;
+    height: 28px;
+    left: 660px;
+    opacity: 0.8;
+    top: 4px;
+    width: 147px;
+  }
+
+  &__inner-3 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-3 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-3-2 {
+    position: absolute;
+    background-color: #7d818d;
+    height: 28px;
+    left: 660px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 147px 28px;
+    opacity: 0.8;
+    top: 4px;
+    width: 147px;
+    mask-image: url("/images/web-app-logos/photo-4.png");
+  }
+
+  &__object-4 {
+    display: contents;
+  }
+
+  &__logo-4 {
+    position: absolute;
+    height: 34px;
+    left: 887px;
+    opacity: 0.8;
+    top: 0px;
+    width: 93px;
+  }
+
+  &__inner-4 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-4 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-4-2 {
+    position: absolute;
+    background-color: #7d818d;
+    height: 34px;
+    left: 887px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 93px 34px;
+    opacity: 0.8;
+    top: 0px;
+    width: 93px;
+    mask-image: url("/images/web-app-logos/photo-1.png");
+  }
+
+  &__object-5 {
+    display: contents;
+  }
+
+  &__logo-5 {
+    position: absolute;
+    height: 26px;
+    left: 1056px;
+    opacity: 0.8;
+    top: 4px;
+    width: 101px;
+  }
+
+  &__inner-5 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-5 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-5-2 {
+    position: absolute;
+    background-color: #7d818d;
+    height: 26px;
+    left: 1056px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 101px 26px;
+    opacity: 0.8;
+    top: 4px;
+    width: 101px;
+    mask-image: url("/images/web-app-logos/photo-2.png");
+  }
+
+  &__object-6 {
+    display: contents;
+  }
+
+  &__logo-6 {
+    position: absolute;
+    height: 30px;
+    left: 1239px;
+    opacity: 0.8;
+    top: 0px;
+    width: 110px;
+  }
+
+  &__inner-6 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-6 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__logo-6-2 {
+    position: absolute;
+    background-color: #7d818d;
+    height: 30px;
+    left: 1239px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-size: 110px 30px;
+    opacity: 0.8;
+    top: 0px;
+    width: 110px;
+    mask-image: url("/images/web-app-logos/photo-3.png");
+  }
+
+  &__line {
+    position: absolute;
+    height: 1px;
+    left: 0;
+    top: 94px;
+    width: 1601px;
+  }
+
+  &__image-7 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+}

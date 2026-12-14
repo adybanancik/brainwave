@@ -1,0 +1,275 @@
+.mobile-app-content-01 {
+  position: absolute;
+  left: 0;
+  top: 1017px;
+  width: 1600px;
+  height: 496px;
+  z-index: 7;
+
+  &__image {
+    display: contents;
+  }
+
+  &__rectangle {
+    position: absolute;
+    background-color: #68d585;
+    height: 180px;
+    left: 453px;
+    opacity: 0.1;
+    border-radius: 10px;
+    top: 264px;
+    width: 214px;
+  }
+
+  &__rectangle-2 {
+    position: absolute;
+    height: 249px;
+    left: 369px;
+    border-radius: 10px;
+    top: 115px;
+    width: 248px;
+  }
+
+  &__image-2 {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__rectangle-copy {
+    position: absolute;
+    left: 269px;
+    border-radius: 10px;
+    box-shadow: 0px 22px 64px 0px #161c2d30;
+    width: 71px;
+    height: 71px;
+    top: 82px;
+  }
+
+  &__image-3 {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__rectangle-copy-6 {
+    position: absolute;
+    left: 647px;
+    border-radius: 10px;
+    box-shadow: 0px 22px 64px 0px #161c2d30;
+    width: 71px;
+    height: 71px;
+    top: 240px;
+  }
+
+  &__image-4 {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__rectangle-copy-2 {
+    position: absolute;
+    left: 640px;
+    border-radius: 10px;
+    box-shadow: 0px 22px 64px 0px #161c2d30;
+    width: 80px;
+    height: 80px;
+    top: 83px;
+  }
+
+  &__image-5 {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__rectangle-copy-5 {
+    position: absolute;
+    left: 434px;
+    border-radius: 10px;
+    box-shadow: 0px 22px 64px 0px #161c2d30;
+    width: 88px;
+    height: 88px;
+    top: 1px;
+  }
+
+  &__image-6 {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__rectangle-copy-7 {
+    position: absolute;
+    left: 394px;
+    border-radius: 10px;
+    box-shadow: 0px 22px 64px 0px #161c2d30;
+    width: 80px;
+    height: 80px;
+    top: 416px;
+  }
+
+  &__image-7 {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__rectangle-copy-3 {
+    position: absolute;
+    left: 245px;
+    border-radius: 10px;
+    box-shadow: 0px 22px 64px 0px #161c2d30;
+    width: 95px;
+    height: 95px;
+    top: 302px;
+  }
+
+  &__image-8 {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__rectangle-copy-4 {
+    position: absolute;
+    left: 520px;
+    border-radius: 10px;
+    box-shadow: 0px 22px 64px 0px #161c2d30;
+    width: 69px;
+    height: 69px;
+    top: 330px;
+  }
+
+  &__image-9 {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__content-right {
+    position: absolute;
+    height: 477px;
+    left: 862px;
+    overflow: clip;
+    color: #161c2d;
+    top: 0px;
+    width: 375px;
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 51.36% 9.6% 27.46% 0;
+    overflow: clip;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 42.57% 0 0 0;
+    line-height: 29px;
+    opacity: 0.7;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+
+  &__subtitle {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    right: 40.71%;
+    font-size: 21px;
+    top: calc(50% - 50.5px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__1-copy-7 {
+    position: absolute;
+    inset: 78.83% 9.6% 0 0;
+    overflow: clip;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 42.57% 0 0 0;
+    line-height: 29px;
+    opacity: 0.7;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+
+  &__subtitle-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    right: 30.09%;
+    font-size: 21px;
+    top: calc(50% - 50.5px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__title {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 58px;
+    left: 0;
+    right: 0;
+    font-size: 48px;
+    top: calc(50% - 238.5px);
+    letter-spacing: -1.8px;
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 27.46% 0 59.12% 0;
+    line-height: 32px;
+    opacity: 0.7;
+    font-size: 19px;
+    letter-spacing: -0.2px;
+  }
+
+  &__dots {
+    position: absolute;
+    left: 303px;
+    top: 178px;
+    width: 123px;
+    height: 112px;
+  }
+}

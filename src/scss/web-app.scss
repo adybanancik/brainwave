@@ -1,0 +1,17 @@
+@use "blocks/fonts";
+@use "blocks/base";
+@use "@/modules/web-app-header/web-app-header";
+@use "@/modules/web-app-hero/web-app-hero";
+@use "@/modules/web-app-logos/web-app-logos";
+@use "@/modules/web-app-features/web-app-features";
+@use "@/modules/web-app-content-01/web-app-content-01";
+@use "@/modules/web-app-content-02/web-app-content-02";
+@use "@/modules/web-app-content-03/web-app-content-03";
+@use "@/modules/web-app-pricing/web-app-pricing";
+@use "@/modules/web-app-footer/web-app-footer";
+@use "@/modules/web-app-path/web-app-path";
+
+.page {
+  height: 5107px;
+  background-color: white;
+}

@@ -1,0 +1,268 @@
+.coworking-locations {
+  position: absolute;
+  left: 0;
+  top: 1385px;
+  width: 1600px;
+  height: 796px;
+  z-index: 6;
+
+  &__seat-01 {
+    position: absolute;
+    height: 556px;
+    left: 255px;
+    overflow: clip;
+    top: 240px;
+    width: 330px;
+  }
+
+  &__subtitle {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 34px;
+    left: 34.09%;
+    right: 34.09%;
+    color: #161c2d;
+    font-size: 24px;
+    text-align: center;
+    top: calc(50% + 212px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 29px;
+    left: 40.76%;
+    opacity: 0.7;
+    right: 40.45%;
+    color: #161c2d;
+    font-size: 17px;
+    text-align: center;
+    top: calc(50% + 249px);
+    letter-spacing: -0.2px;
+    white-space: nowrap;
+  }
+
+  &__img {
+    display: contents;
+  }
+
+  &__img-2 {
+    position: absolute;
+    background-color: #7d818d;
+    inset: 0 0 20.68% 0;
+    border-radius: 10px;
+    box-shadow: 0px 32px 54px 0px #161c2d29;
+  }
+
+  &__bitmap {
+    position: absolute;
+    inset: -38.49% -227.88% -7.19% -41.21%;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: 82px 192px;
+    mask-size: 438px 549px;
+    mask-image: url("/images/coworking-locations/icon-1.svg");
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__seat-02 {
+    position: absolute;
+    height: 570px;
+    left: 625px;
+    overflow: clip;
+    top: 226px;
+    width: 350px;
+  }
+
+  &__subtitle-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 34px;
+    left: 28.29%;
+    right: 28.29%;
+    color: #161c2d;
+    font-size: 24px;
+    text-align: center;
+    top: calc(50% + 219px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 29px;
+    left: 41.57%;
+    opacity: 0.7;
+    right: 41.29%;
+    color: #161c2d;
+    font-size: 17px;
+    text-align: center;
+    top: calc(50% + 256px);
+    letter-spacing: -0.2px;
+    white-space: nowrap;
+  }
+
+  &__img-3 {
+    display: contents;
+  }
+
+  &__img-4 {
+    position: absolute;
+    background-color: #7d818d;
+    inset: 0 0 17.72% 0;
+    border-radius: 10px;
+  }
+
+  &__bitmap-2 {
+    position: absolute;
+    inset: -21.4% -85.14% 14.91% -75.14%;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: 263px 122px;
+    mask-size: 350px 469px;
+    mask-image: url("/images/coworking-locations/icon-3.svg");
+  }
+
+  &__inner-2 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-2 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__seat-03 {
+    position: absolute;
+    height: 570px;
+    left: 1005px;
+    overflow: clip;
+    top: 226px;
+    width: 350px;
+  }
+
+  &__subtitle-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 34px;
+    left: 31.29%;
+    right: 31.57%;
+    color: #161c2d;
+    font-size: 24px;
+    text-align: center;
+    top: calc(50% + 219px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 29px;
+    left: 41.14%;
+    opacity: 0.7;
+    right: 40.86%;
+    color: #161c2d;
+    font-size: 17px;
+    text-align: center;
+    top: calc(50% + 256px);
+    letter-spacing: -0.2px;
+    white-space: nowrap;
+  }
+
+  &__img-5 {
+    display: contents;
+  }
+
+  &__img-6 {
+    position: absolute;
+    background-color: #7d818d;
+    inset: 0 0 17.72% 0;
+    border-radius: 10px;
+  }
+
+  &__bitmap-3 {
+    position: absolute;
+    inset: -22.28% -61.14% 12.28% -107.71%;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: 377px 127px;
+    mask-size: 350px 469px;
+    mask-image: url("/images/coworking-locations/icon-2.svg");
+  }
+
+  &__inner-3 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-3 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__title {
+    position: absolute;
+    height: 142px;
+    left: 485px;
+    overflow: clip;
+    color: #161c2d;
+    text-align: center;
+    top: 0px;
+    width: 630px;
+  }
+
+  &__title-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 58px;
+    left: 0;
+    right: 0;
+    font-size: 48px;
+    top: calc(50% - 71px);
+    letter-spacing: -1.8px;
+  }
+
+  &__subtext-4 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 54.93% 12.86% 0 12.86%;
+    line-height: 32px;
+    opacity: 0.7;
+    font-size: 19px;
+    letter-spacing: -0.2px;
+  }
+}

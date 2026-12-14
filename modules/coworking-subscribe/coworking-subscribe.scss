@@ -1,0 +1,134 @@
+.coworking-subscribe {
+  position: absolute;
+  left: 0;
+  top: 4634px;
+  width: 1600px;
+  height: 406px;
+  z-index: 2;
+
+  &__input-regular-01 {
+    display: contents;
+  }
+
+  &__input {
+    position: absolute;
+    height: 59px;
+    left: 615px;
+    overflow: clip;
+    top: 192px;
+    width: 369px;
+  }
+
+  &__rectangle {
+    position: absolute;
+    background-color: white;
+    border-width: 1px;
+    border-color: #e7e9ed;
+    border-style: solid;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 29px;
+    left: 22px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 17px;
+    top: calc(50% - 14.5px);
+    letter-spacing: -0.2px;
+    width: 318.291px;
+  }
+
+  &__button-solid-style-04 {
+    position: absolute;
+    height: 59px;
+    left: 616px;
+    top: 268px;
+    width: 368px;
+  }
+
+  &__button-1 {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__rectangle-2 {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    right: 0;
+    font-size: 17px;
+    text-align: center;
+    color: white;
+    top: calc(50% - 16.5px);
+    letter-spacing: -0.6px;
+  }
+
+  &__title {
+    position: absolute;
+    height: 406px;
+    left: 537px;
+    overflow: clip;
+    color: #161c2d;
+    text-align: center;
+    top: 0px;
+    width: 527px;
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 18.23% 0 66.01% 0;
+    line-height: 32px;
+    opacity: 0.7;
+    font-size: 19px;
+    letter-spacing: -0.2px;
+  }
+
+  &__inner {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 87.19% 15.37% 0 15.37%;
+    line-height: 0;
+    opacity: 0.7;
+    font-size: 15px;
+    letter-spacing: -0.1px;
+  }
+
+  &__subtext-4 {
+    line-height: 26px;
+  }
+
+  &__subtext-5 {
+    line-height: 26px;
+  }
+
+  &__title-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 58px;
+    left: 13.19%;
+    right: 13.19%;
+    font-size: 48px;
+    top: calc(50% - 203px);
+    letter-spacing: -1.8px;
+    white-space: nowrap;
+  }
+}

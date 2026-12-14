@@ -1,0 +1,70 @@
+.agency-header {
+  position: absolute;
+  width: 1189px;
+  height: 50px;
+  left: 166px;
+  top: 16px;
+  z-index: 10;
+
+  &__menu {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 26px;
+    left: 19.51%;
+    right: 52.48%;
+    color: #161c2d;
+    font-size: 15px;
+    top: calc(50% - 13px);
+    letter-spacing: -0.1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__button-solid-style-06 {
+    position: absolute;
+    inset: 0 0 0 82.42%;
+  }
+
+  &__button-1 {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+  }
+
+  &__bg {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    left: 0;
+    right: 0;
+    font-size: 17px;
+    text-align: center;
+    color: white;
+    top: calc(50% - 12px);
+    letter-spacing: -0.5px;
+  }
+
+  &__subtitle {
+    position: absolute;
+    font-family: "rubik", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    left: 2.52%;
+    right: 84.52%;
+    color: #161c2d;
+    font-size: 24px;
+    top: calc(50% - 15px);
+    letter-spacing: -0.1333px;
+    white-space: nowrap;
+  }
+}

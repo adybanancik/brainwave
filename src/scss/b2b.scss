@@ -1,0 +1,17 @@
+@use "blocks/fonts";
+@use "blocks/base";
+@use "@/modules/b2b-header/b2b-header";
+@use "@/modules/b2b-hero/b2b-hero";
+@use "@/modules/b2b-alert/b2b-alert";
+@use "@/modules/b2b-content-01/b2b-content-01";
+@use "@/modules/b2b-services/b2b-services";
+@use "@/modules/b2b-content-02/b2b-content-02";
+@use "@/modules/b2b-video/b2b-video";
+@use "@/modules/b2b-testimonial/b2b-testimonial";
+@use "@/modules/b2b-cta/b2b-cta";
+@use "@/modules/b2b-footer/b2b-footer";
+
+.page {
+  height: 4742px;
+  background-color: white;
+}

@@ -1,0 +1,105 @@
+.agency-testimonial {
+  position: absolute;
+  width: 1600px;
+  height: 635px;
+  left: 0px;
+  top: 6304px;
+  z-index: 2;
+
+  &__bg {
+    display: contents;
+  }
+
+  &__bg-2 {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 0;
+  }
+
+  &__inner {
+    position: absolute;
+    inset: -30.71% 9.56% -76.69% 6.56%;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: -105px 195px;
+    mask-size: 1600px 635px;
+    mask-image: url("/images/agency-testimonial/icon-2.svg");
+  }
+
+  &__image {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__title {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    inset: 29.13% 29.5% 50.08% 29.56%;
+    line-height: 44px;
+    font-size: 32px;
+    text-align: center;
+    color: white;
+    letter-spacing: -1.2px;
+  }
+
+  &__oval {
+    position: absolute;
+    inset: 56.69% 47.56% 31.34% 47.69%;
+  }
+
+  &__image-2 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    inset: 21.1% 31.56% 76.38% 31.62%;
+    line-height: normal;
+    color: #68d585;
+    font-size: 13px;
+    text-align: center;
+    letter-spacing: 1.625px;
+    text-transform: uppercase;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 26px;
+    left: 46.66%;
+    opacity: 0.65;
+    right: 46.66%;
+    font-size: 15px;
+    text-align: center;
+    color: white;
+    top: calc(50% + 162.5px);
+    letter-spacing: -0.1px;
+    white-space: nowrap;
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 29px;
+    left: 47.97%;
+    right: 47.84%;
+    font-size: 17px;
+    text-align: center;
+    color: white;
+    top: calc(50% + 135.5px);
+    letter-spacing: -0.2px;
+    white-space: nowrap;
+  }
+}

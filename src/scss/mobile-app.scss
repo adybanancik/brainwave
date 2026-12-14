@@ -1,0 +1,17 @@
+@use "blocks/fonts";
+@use "blocks/base";
+@use "@/modules/mobile-app-header/mobile-app-header";
+@use "@/modules/mobile-app-hero/mobile-app-hero";
+@use "@/modules/mobile-app-content-01/mobile-app-content-01";
+@use "@/modules/mobile-app-content-02/mobile-app-content-02";
+@use "@/modules/mobile-app-how/mobile-app-how";
+@use "@/modules/mobile-app-video/mobile-app-video";
+@use "@/modules/mobile-app-features/mobile-app-features";
+@use "@/modules/mobile-app-testimonial/mobile-app-testimonial";
+@use "@/modules/mobile-app-pricing/mobile-app-pricing";
+@use "@/modules/mobile-app-footer/mobile-app-footer";
+
+.page {
+  height: 7040px;
+  background-color: white;
+}

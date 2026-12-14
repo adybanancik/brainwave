@@ -1,0 +1,339 @@
+.jobs-hero {
+  overflow: hidden;
+  position: absolute;
+  left: 0;
+  top: 0px;
+  width: 1600px;
+  height: 761px;
+  z-index: 8;
+
+  &__bg {
+    display: contents;
+  }
+
+  &__bg-2 {
+    position: absolute;
+    height: 761px;
+    left: 0;
+    top: 0px;
+    width: 1601px;
+  }
+
+  &__image {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__image-2 {
+    display: contents;
+  }
+
+  &__fill-1 {
+    position: absolute;
+    height: 109px;
+    left: 1155px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: -1155px -289px;
+    mask-size: 1601px 761px;
+    top: 289px;
+    width: 107px;
+    mask-image: url("/images/jobs-hero/icon-3.svg");
+  }
+
+  &__image-3 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__oval {
+    position: absolute;
+    left: 849px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: -849px -648px;
+    mask-size: 1601px 761px;
+    width: 170px;
+    height: 170px;
+    top: 648px;
+    mask-image: url("/images/jobs-hero/icon-3.svg");
+  }
+
+  &__image-4 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__wave-1 {
+    position: absolute;
+    height: 2447px;
+    left: -868px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: 868px 586px;
+    mask-size: 1601px 761px;
+    opacity: 0.03;
+    top: -586px;
+    width: 4384px;
+    mask-image: url("/images/jobs-hero/icon-3.svg");
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-5 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__office {
+    position: absolute;
+    height: 685px;
+    left: 904px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: -904px -124px;
+    mask-size: 1601px 761px;
+    top: 124px;
+    width: 481px;
+    mask-image: url("/images/jobs-hero/icon-3.svg");
+  }
+
+  &__inner-2 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-6 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__content {
+    position: absolute;
+    height: 402px;
+    left: 245px;
+    overflow: visible;
+    top: 203px;
+    width: 731px;
+  }
+
+  &__form {
+    display: contents;
+  }
+
+  &__bottom {
+    position: absolute;
+    inset: 93.53% 58.55% 0 0.14%;
+    overflow: visible;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 26px;
+    left: 0;
+    opacity: 0.7;
+    right: 1.32%;
+    color: #161c2d;
+    font-size: 15px;
+    top: calc(50% - 13px);
+    letter-spacing: -0.1px;
+    white-space: nowrap;
+  }
+
+  &__bg-3 {
+    position: absolute;
+    background-color: #473bf0;
+    inset: 65.67% 0 10.7% 0.27%;
+    border-radius: 10px;
+    box-shadow: 0px 54px 53px -23px #161c2d24;
+  }
+
+  &__button-solid-style-04 {
+    position: absolute;
+    inset: 71.39% 2.87% 15.92% 75.65%;
+  }
+
+  &__button-1 {
+    position: absolute;
+    inset: 0;
+    overflow: visible;
+  }
+
+  &__rectangle {
+    position: absolute;
+    background-color: #161c2d;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    right: 0;
+    font-size: 17px;
+    text-align: center;
+    color: white;
+    top: calc(50% - 16.5px);
+    letter-spacing: -0.6px;
+  }
+
+  &__input-select-with-label {
+    position: absolute;
+    inset: 71.64% 62.65% 15.92% 3.15%;
+  }
+
+  &__input {
+    position: absolute;
+    inset: 0;
+    overflow: visible;
+  }
+
+  &__bg-solid {
+    position: absolute;
+    background-color: white;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__bg-border {
+    position: absolute;
+    border-width: 1px;
+    border-color: #e7e9ed;
+    border-style: solid;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: normal;
+    left: 19px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 15px;
+    top: calc(50% - 10px);
+    letter-spacing: -0.1765px;
+    white-space: nowrap;
+  }
+
+  &__input-select-with-label-copy {
+    position: absolute;
+    inset: 71.64% 26.4% 15.92% 39.4%;
+  }
+
+  &__input-2 {
+    position: absolute;
+    inset: 0;
+    overflow: visible;
+  }
+
+  &__bg-main {
+    position: absolute;
+    background-color: white;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__bg-border-2 {
+    position: absolute;
+    border-width: 1px;
+    border-color: #e7e9ed;
+    border-style: solid;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  &__subtext-4 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    line-height: 26px;
+    left: 18px;
+    color: #161c2d;
+    font-size: 15px;
+    top: calc(50% - 13px);
+    letter-spacing: -0.1px;
+    width: 193px;
+  }
+
+  &__icons-dropdown-solid {
+    position: absolute;
+    inset: 32% 4.8% 32% 88%;
+  }
+
+  &__small-down {
+    display: contents;
+  }
+
+  &__path {
+    translate: -50% -50%;
+    position: absolute;
+    height: 4px;
+    left: 50%;
+    top: 50%;
+    width: 8px;
+  }
+
+  &__inner-3 {
+    position: absolute;
+    inset: -25% -12.5%;
+  }
+
+  &__image-7 {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__title {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 65px;
+    left: 0;
+    right: 32.69%;
+    color: #161c2d;
+    font-size: 60px;
+    top: calc(50% - 201px);
+    letter-spacing: -2px;
+  }
+
+  &__subtext-5 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 38.56% 29.14% 45.52% 0;
+    line-height: 32px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 19px;
+    letter-spacing: -0.2px;
+  }
+}

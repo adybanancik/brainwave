@@ -1,0 +1,243 @@
+.b2b-content-02 {
+  position: absolute;
+  left: 0;
+  top: 2271px;
+  width: 1600px;
+  height: 744px;
+  z-index: 4;
+
+  &__oval {
+    position: absolute;
+    left: 264px;
+    width: 312px;
+    height: 312px;
+    top: 92px;
+  }
+
+  &__image {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__inner {
+    position: absolute;
+    display: flex;
+    height: 744px;
+    align-items: center;
+    justify-content: center;
+    left: 301px;
+    top: 0px;
+    width: 389px;
+  }
+
+  &__inner-2 {
+    scale: 1 -1;
+    flex: none;
+    rotate: 180deg;
+  }
+
+  &__man-standing {
+    height: 744px;
+    position: relative;
+    width: 389px;
+  }
+
+  &__inner-3 {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-2 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__content-right {
+    position: absolute;
+    height: 344px;
+    left: 856px;
+    overflow: clip;
+    top: 36px;
+    width: 470px;
+  }
+
+  &__icon-01 {
+    position: absolute;
+    inset: 74.13% 60.85% 16.57% 0.21%;
+    overflow: clip;
+  }
+
+  &__icon {
+    display: contents;
+  }
+
+  &__check-small {
+    position: absolute;
+    inset: 31.25% 90.16% 29.81% 0;
+  }
+
+  &__image-3 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 18.03%;
+    right: 4.37%;
+    color: #161c2d;
+    font-size: 19px;
+    top: calc(50% - 16px);
+    letter-spacing: -0.2px;
+    white-space: nowrap;
+  }
+
+  &__icon-01-copy {
+    position: absolute;
+    inset: 74.13% 7.23% 16.57% 52.34%;
+    overflow: clip;
+  }
+
+  &__icon-2 {
+    display: contents;
+  }
+
+  &__check-small-2 {
+    position: absolute;
+    inset: 31.25% 90.53% 28.13% 0;
+  }
+
+  &__image-4 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 17.37%;
+    right: 3.68%;
+    color: #161c2d;
+    font-size: 19px;
+    top: calc(50% - 16px);
+    letter-spacing: -0.2px;
+    white-space: nowrap;
+  }
+
+  &__icon-01-copy-3 {
+    position: absolute;
+    inset: 90.7% 70.21% 0 0.21%;
+    overflow: clip;
+  }
+
+  &__icon-3 {
+    display: contents;
+  }
+
+  &__check-small-3 {
+    position: absolute;
+    inset: 31.25% 87.05% 29.81% 0;
+  }
+
+  &__image-5 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 23.74%;
+    right: 4.32%;
+    color: #161c2d;
+    font-size: 19px;
+    top: calc(50% - 16px);
+    letter-spacing: -0.2px;
+    white-space: nowrap;
+  }
+
+  &__icon-01-copy-2 {
+    position: absolute;
+    inset: 90.7% 0 0 52.34%;
+    overflow: clip;
+  }
+
+  &__icon-4 {
+    display: contents;
+  }
+
+  &__check-small-4 {
+    position: absolute;
+    inset: 31.25% 91.96% 29.81% 0;
+  }
+
+  &__image-6 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__subtext-4 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 14.73%;
+    right: 1.79%;
+    color: #161c2d;
+    font-size: 19px;
+    top: calc(50% - 16px);
+    letter-spacing: -0.2px;
+    white-space: nowrap;
+  }
+
+  &__title {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 48px;
+    left: 0;
+    right: 7.87%;
+    color: #161c2d;
+    font-size: 36px;
+    top: calc(50% - 172px);
+    letter-spacing: -1.2px;
+  }
+
+  &__subtext-5 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 33.43% 7.66% 38.66% 0;
+    line-height: 32px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 19px;
+    letter-spacing: -0.2px;
+  }
+}

@@ -1,0 +1,116 @@
+.web-app-content-01 {
+  position: absolute;
+  left: 0;
+  top: 1285px;
+  width: 1600px;
+  height: 424px;
+  z-index: 5;
+
+  &__content-right {
+    position: absolute;
+    height: 280px;
+    left: 937px;
+    overflow: clip;
+    top: 84px;
+    width: 410px;
+  }
+
+  &__button-solid-style-03 {
+    position: absolute;
+    inset: 88.57% 56.1% 0 0;
+  }
+
+  &__button-1 {
+    position: absolute;
+    inset: -3.13% 1.32% 3.13% 0;
+    overflow: clip;
+  }
+
+  &__subtitle {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 0;
+    color: #473bf0;
+    font-size: 21px;
+    top: calc(50% - 16px);
+    letter-spacing: -1.2px;
+    white-space: nowrap;
+  }
+
+  &__title {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 48px;
+    left: 0;
+    right: 5.12%;
+    color: #161c2d;
+    font-size: 36px;
+    top: calc(50% - 140px);
+    letter-spacing: -1.2px;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 41.79% 0 23.93% 0;
+    line-height: 32px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 19px;
+    letter-spacing: -0.2px;
+  }
+
+  &__image {
+    display: contents;
+  }
+
+  &__img {
+    position: absolute;
+    background-color: #94a2b6;
+    height: 424px;
+    left: 245px;
+    border-radius: 8px;
+    box-shadow: 0px 42px 44px -10px #0117301f;
+    top: 0px;
+    width: 600px;
+  }
+
+  &__laptop {
+    position: absolute;
+    height: 475px;
+    left: 243px;
+    mask-clip: no-clip;
+    mask-repeat: no-repeat;
+    mask-position: -32px 1px;
+    mask-size: 668px 500px;
+    top: -1px;
+    width: 719px;
+    mask-image: url("/images/web-app-content-01/icon-1.svg");
+  }
+
+  &__inner {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__image-2 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+  }
+
+  &__tail-right {
+    position: absolute;
+    left: 164px;
+    top: 8px;
+    width: 15px;
+    height: 15px;
+  }
+}

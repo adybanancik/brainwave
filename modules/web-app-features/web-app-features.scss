@@ -1,0 +1,152 @@
+.web-app-features {
+  position: absolute;
+  left: 0;
+  top: 1018px;
+  width: 1600px;
+  height: 135px;
+  z-index: 6;
+
+  &__inner {
+    position: absolute;
+    height: 134px;
+    left: 1005px;
+    overflow: clip;
+    top: 0px;
+    width: 353px;
+  }
+
+  &__subtitle {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 17%;
+    right: 33.43%;
+    color: #161c2d;
+    font-size: 21px;
+    top: calc(50% - 67px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__subtext {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 35.07% 0 0 17.28%;
+    line-height: 29px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+
+  &__chart-bar-33 {
+    position: absolute;
+    inset: 6.72% 90.37% 67.91% 0;
+  }
+
+  &__image {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__inner-2 {
+    position: absolute;
+    height: 134px;
+    left: 629px;
+    overflow: clip;
+    top: 0px;
+    width: 341px;
+  }
+
+  &__subtitle-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 19.06%;
+    right: 28.45%;
+    color: #161c2d;
+    font-size: 21px;
+    top: calc(50% - 67px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__subtext-2 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 35.07% 0 0 19.35%;
+    line-height: 29px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+
+  &__a-sync {
+    position: absolute;
+    inset: 6.72% 89.15% 64.93% 0;
+  }
+
+  &__image-2 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__inner-3 {
+    position: absolute;
+    height: 134px;
+    left: 246px;
+    overflow: clip;
+    top: 1px;
+    width: 344px;
+  }
+
+  &__subtitle-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 700;
+    line-height: 32px;
+    left: 17.44%;
+    right: 12.79%;
+    color: #161c2d;
+    font-size: 21px;
+    top: calc(50% - 67px);
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+  }
+
+  &__subtext-3 {
+    position: absolute;
+    font-family: "Gilroy", "dm-sans", sans-serif;
+    font-weight: 400;
+    inset: 35.07% 0 0 17.73%;
+    line-height: 29px;
+    opacity: 0.7;
+    color: #161c2d;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+
+  &__ic-layers-48px {
+    position: absolute;
+    inset: 6.72% 89.83% 65.67% 0;
+  }
+
+  &__image-3 {
+    position: absolute;
+    display: block;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
